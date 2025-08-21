@@ -1,0 +1,85 @@
+
+ .image-container {
+  position: relative;
+  display: inline-block;
+}
+
+.text-overlay {
+ 
+  position: absolute;
+  top:50%; /* distance from the top of the image */
+  left: 20%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+  background-size: cover;
+}
+/* /search */
+.search-input {
+      border: 1px solid #6f42c1;
+      color: #6f42c1;
+    }
+
+    .search-input::placeholder {
+      color: #6f42c1;
+    }
+
+    .btn-purple {
+      background-color: #9c27b0;
+      color: white;
+    }
+
+    .btn-outline-purple {
+      border: 1px solid #9c27b0;
+      color: #9c27b0;
+    }
+    /* cards */
+    .sear{
+      margin: 20px;
+    }
+    /* hover */
+    .card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+    
+    /* purple pointer */
+    body { 
+      height: 100%; 
+     }
+
+    /* custom cursor using an inline SVG data URI (hotspot at 8 8) */
+    body {
+      cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16'><circle cx='8' cy='8' r='6' fill='%236A1B9A'/></svg>") 8 8, auto;
+  }
+  
+
+    /* small demo styling */
+
+    .image-container {
+  position: relative;
+  display: inline-block;
+}
+
+.label {
+  position: absolute;
+  top: 160px;
+  left: 10px;
+  background-color: purple;
+  color: white;
+  padding: 5px 10px;
+  
+  font-family: sans-serif;
+  font-size: 14px;
+  z-index: 1;
+}
+.soc{
+  padding: 5px;
+}
+.nav-item{
+  margin-right: 20px;
+}
+    
